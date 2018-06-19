@@ -7,3 +7,6 @@ The Glitch plans on corrupting Burritovill, so the hero must get past all of The
 
 # Rewards
 After defeating The Glitch, the player receives the Retro Da Box, The Glitch, and ChikensRKings collectibles. In addition, the title screen also changes.
+
+# Fun Facts
+* Depending on which character was selected, in the opening cutscene, The Glitch will address the character by-name, mocking them.
