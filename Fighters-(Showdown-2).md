@@ -17,7 +17,7 @@ Mediumweights often have balanced stats and have average health. They can jump d
 The mediumweights consist of:
 
 * [Quirko](https://github.com/datatags/burrito-men-showdown/wiki/Quirko)
-* Bill the Burrito Man
+* [Bill the Burrito Man](https://github.com/datatags/burrito-men-showdown/wiki/Bill-the-Burrito-Man)
 * Fish Stickman
 * George the Burger Man
 * Trickster
