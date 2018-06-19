@@ -7,7 +7,7 @@ The lightweights consist of:
 * [Bob Da Ball](https://github.com/datatags/burrito-men-showdown/wiki/Bob-Da-Ball)
 * [Squirt the Annoyer](https://github.com/datatags/burrito-men-showdown/wiki/Squirt-the-Annoyer)
 * [Edgar and Frod](https://github.com/datatags/burrito-men-showdown/wiki/Edgar-and-Frod)
-* Mr. Avocado the Pineapple
+* [Mr. Avocado the Pineapple](https://github.com/datatags/burrito-men-showdown/wiki/Mr.-Avocado-the-Pineapple)
 * Squid Squad
 * Mr. PBJ
 
