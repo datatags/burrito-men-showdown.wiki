@@ -2,3 +2,6 @@ _Edgar's Mansion_ is a stage in both Burrito Men Showdown games. It is based off
 
 # Layout
 The bottom of the stage is relatively flat, curving up to the left. From here, fighters can jump up to the platform above them, or across to the right. Heavyweights may have trouble navigating this stage, but can overpower the enemy with their projectile attacks.  
+
+## Changes in _Showdown 2_
+No changes to this stage are present; This stage was left unaltered. 
