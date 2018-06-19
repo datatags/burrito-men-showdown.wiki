@@ -1,4 +1,4 @@
-Squirt the Annoyer is a smallfry Burrito Man and a lightweight fighter in the Burrito Men Showdown series. 
+Squirt the Annoyer is a smallfry Burrito Man and a lightweight [fighter](https://github.com/datatags/burrito-men-showdown/wiki/Fighters-(Showdown-2)) in the Burrito Men Showdown series. 
 
 # Overview
 Squirt makes his appearance in Burrito Men Showdown 2, where he's the fastest, and jumps the highest. Squirt attacks fast, but suffers from low health, having just 75. Squirt's Melee A attack is the Crazy Cry, his Projectile Attack is the Spazzy Magic, his Melee B attack is the Pitiful Punch. 
