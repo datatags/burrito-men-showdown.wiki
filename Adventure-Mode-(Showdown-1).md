@@ -7,7 +7,13 @@ The Glitch plans on corrupting Burritovill, so the hero must get past all of The
 
 # Levels
 * **Level 1**: The player fights Quirko in his mansion.
-* **Level 2**: The player fights Bob Da Ball in 
+* **Level 2**: The player fights Bob Da Ball in [his home world](https://github.com/datatags/burrito-men-showdown/wiki/Planet-Box)
+* **Level 3**: The player fights Chimi Changa in Burrito Town
+* **Level 4**: The player fights Bob the Narwhal in World of Random
+* **Level 5**: The player fights Trickster at Dork Industries
+* **Level 6**: The player fights Da Box in his own realm
+* **Level 7**: The player fights Retro Da Box in his own retro realm
+* **Level 8**: The player fights The Glitch in an unknown environment 
 
 # Rewards
 After defeating The Glitch, the player receives the Retro Da Box, The Glitch, and ChikensRKings collectibles. In addition, the title screen also changes.
