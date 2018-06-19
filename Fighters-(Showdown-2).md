@@ -4,7 +4,7 @@ The fighters in Burrito Men Showdown 2 represent the playable heroes and villain
 Lightweights are often more agile then the likes of mediumweights and heavyweight. They can usally jump higher, have greater speed, and can attack quick. The suffer however, from low health.
 
 The lightweights consist of:
-* Bob Da Ball 
+* [Bob Da Ball](https://github.com/datatags/burrito-men-showdown/wiki/Bob-Da-Ball)
 * Squirt the Annoyer
 * Edgar and Frod
 * Mr. Avocado the Pineapple
