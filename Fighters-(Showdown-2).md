@@ -29,7 +29,7 @@ The heaviest of all, these characters are slower moving, but are hearty and will
 The heavyweights consist of:
 
 * Chimi Changa
-* Da Box
+* [Da Box](https://github.com/datatags/burrito-men-showdown/wiki/Da-Box)
 * Plaid Skull
 * Dark Quirko
 * Knightly Potato
