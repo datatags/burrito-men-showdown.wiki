@@ -2,4 +2,9 @@ Da Box is the arch rival of Bill the Burrito Man and a heavyweight fighter in th
 
 # Overview (_Showdown 1_)
 
-Da Box is one of the stronger fighters in the game, with his attacks having more range, thus dealing more damage. Da Box's Melee attack is the Flame Breath and his projectile is the Evil Energy. Da Box is present on the thumbnail of the project, battling [Bob Da Ball](ub.com/datatags/burrito-men-showdown/wiki/Bob-Da-Ball/). 
+Da Box is one of the stronger fighters in the game, with his attacks having more range, thus dealing more damage. Da Box's Melee attack is the Flame Breath and his projectile is the Evil Energy. Da Box is present on the thumbnail of the project, battling Bob Da Ball.
+
+# Overview (_Showdown 2_)
+Da Box makes a return as one of the most powerful fighters. Da Box moves quite slow, but more than makes up for it with his mighty Melee and Projectile attacks. His Melee A attack is the Da Box Sheild, dealing high damage. His Projectile is the Purple Fire Flame. His Melee B attack is the Flame Breath, returning from the original game. 
+
+Da Box, like most heavyweights, suffers from low speed and agility and, because of this, isn't the greatest when it comes to fast-paced battles. Instead, Da Box can overpower his foes with his Triple Shot, dealing massive damage when in direct contact with the opponent. Da Box's Flame Breath is noticibly weaker than in _Showdown 1_, but still manages as one of the most powerful attacks in the game.   
