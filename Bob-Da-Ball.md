@@ -1,4 +1,9 @@
 Bob Da Ball is an orb with unique powers from the Burrito Men Series and a Lightweight Fighter in the Burrito Men Showdown games. 
 
 # Overveiw (_Showdown 1_)
-Bob Da Ball is the third character in the game and serves as the enemy in Adventure Mode level two. Bob's Melee attack is his Cosmic Aura and his ranged is the Laser  Blast. He is also featured on the thumbnail of the game battling Da Box.  
+Bob Da Ball is the third character in the game and serves as the enemy in Adventure Mode level two. Bob's Melee attack is his Cosmic Aura and his ranged is the Laser  Blast. He is also featured on the thumbnail of the game battling Da Box.
+
+Collectible Description:
+Bob Da Ball grew up on Planet Box, and was freinds with Da Box before Da Box's downfall. Quirko found Bob and they (After an akward greeting) became freinds. In Burrito Men Showown, Bob Da Ball shows off his orb powers with excellent melee and ranged attacks. 'My name is Bob!'"
+
+  
