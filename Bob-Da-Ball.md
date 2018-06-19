@@ -8,5 +8,5 @@ Collectible Description:
 _Bob Da Ball grew up on Planet Box, and was freinds with Da Box before Da Box's downfall. Quirko found Bob and they (After an akward greeting) became freinds. In Burrito Men Showown, Bob Da Ball shows off his orb powers with excellent melee and ranged attacks. 'My name is Bob!'"_
 
 # Overveiw (_Showdown 2_)
-Bob Da Ball received major changes in the sequel to the original Burrito Men Showdown. He now has his own statistics which makes him more fun to play as. Bob has 110 health, slightly below average. 
+Bob Da Ball received major changes in the sequel to the original Burrito Men Showdown. He now has his own statistics which makes him more fun to play as. Bob has 110 health, slightly below average, and has a speed value of 4.5, making him move nice and even-paced.
   
