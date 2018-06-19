@@ -6,7 +6,7 @@ Lightweights are often more agile then the likes of mediumweights and heavyweigh
 The lightweights consist of:
 * [Bob Da Ball](https://github.com/datatags/burrito-men-showdown/wiki/Bob-Da-Ball)
 * [Squirt the Annoyer](https://github.com/datatags/burrito-men-showdown/wiki/Squirt-the-Annoyer)
-* Edgar and Frod
+* [Edgar and Frod](https://github.com/datatags/burrito-men-showdown/wiki/Edgar-and-Frod)
 * Mr. Avocado the Pineapple
 * Squid Squad
 * Mr. PBJ
