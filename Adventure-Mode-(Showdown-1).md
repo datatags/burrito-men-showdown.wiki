@@ -7,7 +7,7 @@ The Glitch plans on corrupting Burritovill, so the hero must get past all of The
 
 # Levels
 * **Level 1**: The player fights Quirko in his mansion.
-* **Level 2**: The player fights Bob Da Ball in [his home world](https://github.com/datatags/burrito-men-showdown/wiki/Planet-Box)
+* **Level 2**: The player fights [Bob Da Ball](https://github.com/datatags/burrito-men-showdown/wiki/Bob-Da-Ball) in [his home world](https://github.com/datatags/burrito-men-showdown/wiki/Planet-Box)
 * **Level 3**: The player fights Chimi Changa in Burrito Town
 * **Level 4**: The player fights Bob the Narwhal in World of Random
 * **Level 5**: The player fights Trickster at Dork Industries
