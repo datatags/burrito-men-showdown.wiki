@@ -1,0 +1,1 @@
+The Squid Squad consists of George the Squid, George the Hyper Squid, and George the Evil Squid. They live in Aburbalgon and are lightweight fighters in Burrito Men Showdown 2.
