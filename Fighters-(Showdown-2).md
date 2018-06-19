@@ -21,7 +21,7 @@ The mediumweights consist of:
 * Fish Stickman
 * George the Burger Man
 * Trickster
-* Bob The Narwhal
+* [Bob the Narwhal](https://github.com/datatags/burrito-men-showdown/wiki/Bob-The-Narwhal)
 
 ## _Heavyweights_
 The heaviest of all, these characters are slower moving, but are hearty and will put up a fight. They have high health, but suffer from slower attack speed. 
