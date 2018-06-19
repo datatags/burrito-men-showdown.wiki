@@ -9,4 +9,8 @@ This is a list of Attacks in both Burrito Men Showdown games.
 * Karate Chop
 * Snowball Throw
 ## Bob Da Ball
-
+* Cosmic Aura
+* Laser Blast
+## Da Box
+* Flame Breath
+*  
