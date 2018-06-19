@@ -13,4 +13,10 @@ This is a list of Attacks in both Burrito Men Showdown games.
 * Laser Blast
 ## Da Box
 * Flame Breath
-*  
+* Evil Energy
+## Chimi Changa
+* Awesome Smash
+* Epic Shot
+## Bob The Narhwal
+* Tail Whap
+* 
