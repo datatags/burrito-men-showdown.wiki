@@ -1,0 +1,1 @@
+Quirko is a big-nosed mediumweight fighter in the Burrito Men Showdown series. 
