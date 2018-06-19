@@ -1,1 +1,5 @@
 Da Box is the arch rival of Bill the Burrito Man and a heavyweight fighter in the Burrito Men Showdown series. He first appeared in the scratch game, [Da Adventures of Bill](https://scratch.mit.edu/projects/92760892/) where he was the main antagonist. In both Burrito Men Showdown games, Da Box has powerful attacks, however moves slower than most fighters. In the original Burrito Men Showdown, Da Box serves as the opponent for level 6 in [Adventure Mode](https://github.com/datatags/burrito-men-showdown/wiki/Adventure-Mode-(Showdown-1)). 
+
+# Overview (_Showdown 1_)
+
+Da Box is one of the stronger fighters in the game, with his attacks having more range, thus dealing more damage. Da Box's Melee attack is the Flame Breath and his projectile is the Evil Energy. Da Box is present on the thumbnail of the project, battling [Bob Da Ball](ub.com/datatags/burrito-men-showdown/wiki/Bob-Da-Ball/). 
