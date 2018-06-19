@@ -36,5 +36,5 @@ The heavyweights consist of:
 * Dark Quirko
 * Knightly Potato
 * Retro Da Box
-*Earth Bob Da Ball
+* Earth Bob Da Ball
 
