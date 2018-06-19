@@ -9,7 +9,7 @@ The lightweights consist of:
 * [Edgar and Frod](https://github.com/datatags/burrito-men-showdown/wiki/Edgar-and-Frod)
 * [Mr. Avocado the Pineapple](https://github.com/datatags/burrito-men-showdown/wiki/Mr.-Avocado-the-Pineapple)
 * [Squid Squad ](https://github.com/datatags/burrito-men-showdown/wiki/Squid-Squad)
-* Mr. PBJ
+* [Mr. PBJ](https://github.com/datatags/burrito-men-showdown/wiki/Mr.-PBJ)
 
 ## _Mediumweights_
 Mediumweights often have balanced stats and have average health. They can jump decently high and have normal speed.
