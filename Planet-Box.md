@@ -1,0 +1,1 @@
+Planet Box is a planet located a ways away from Burritovile and serves as Bob's home world. It is also a stage in both Burrito Men Showdown games. In the original _Showdown_, it is one of the only stages not used in Adventure Mode.
