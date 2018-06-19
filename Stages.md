@@ -7,7 +7,7 @@ Stages are the environments that [characters](https://github.com/datatags/burrit
 * [Edgar's Mansion](https://github.com/datatags/burrito-men-showdown/wiki/Edgar's-Mansion)
 * Quirko's Mansion
 * Dork Industries
-* Planet Box
+* [Planet Box](https://github.com/datatags/burrito-men-showdown/wiki/Planet-Box)
 * Da Box Realm
 * World of Weisboys
 
@@ -19,7 +19,7 @@ Stages are the environments that [characters](https://github.com/datatags/burrit
 * [Edgar's Mansion](https://github.com/datatags/burrito-men-showdown/wiki/Edgar's-Mansion)
 * Aburbalgon
 * Dork Industries
-* Planet Box
+* [Planet Box](https://github.com/datatags/burrito-men-showdown/wiki/Planet-Box)
 * Da Box Realm
 * World of Weisboys
 * Bob's Room
