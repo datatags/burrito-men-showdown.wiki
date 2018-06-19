@@ -1,0 +1,1 @@
+Da Box is the arch rival of Bill the Burrito Man and a heavyweight fighter in the Burrito Men Showdown series. He first appeared in the scratch game, [Da Adventures of Bill](https://scratch.mit.edu/projects/92760892/) where he was the main antagonist. In both Burrito Men Showdown games, Da Box has powerful attacks, however moves slower than most fighters.
