@@ -1,5 +1,5 @@
 # Welcome to the Burrito Men Showdown Wiki!
-**_Here you'll find info on [characters](https://github.com/datatags/burrito-men-showdown/wiki/Fighters-(Showdown-2)), attacks, [stages](https://github.com/datatags/burrito-men-showdown/wiki/Stages), strategies, and more!_**
+**_Here you'll find info on [characters](https://github.com/datatags/burrito-men-showdown/wiki/Fighters-(Showdown-2)), [attacks](https://github.com/datatags/burrito-men-showdown/wiki/Attacks), [stages](https://github.com/datatags/burrito-men-showdown/wiki/Stages), strategies, and more!_**
 **_(Soon!)_**
 
 
