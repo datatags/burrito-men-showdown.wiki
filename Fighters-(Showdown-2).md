@@ -25,3 +25,16 @@ The mediumweights consist of:
 * Trickster
 * Bob The Narwhal
 
+## _Heavyweights_
+The heaviest of all, these characters are slower moving, but are hearty and will put up a fight. They have high health, but suffer from slower attack speed. 
+
+The heavyweights consist of:
+
+* Chimi Changa
+* Da Box
+* Plaid Skull
+* Dark Quirko
+* Knightly Potato
+* Retro Da Box
+*Earth Bob Da Ball
+
