@@ -5,6 +5,10 @@ Adventure Mode acts as a single player story campaign mode in Burrito Men Showdo
 
 The Glitch plans on corrupting Burritovill, so the hero must get past all of The Glitch's defenses and destroy him to save the world. 
 
+# Levels
+* **Level 1**: The player fights Quirko in his mansion.
+* **Level 2**: The player fights Bob Da Ball in 
+
 # Rewards
 After defeating The Glitch, the player receives the Retro Da Box, The Glitch, and ChikensRKings collectibles. In addition, the title screen also changes.
 
