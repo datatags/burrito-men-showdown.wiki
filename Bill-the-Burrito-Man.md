@@ -1,4 +1,4 @@
-Bill the Burrito Man lives in Burrito Town and stars in many of weisboys' games on scratch. Bill is a mediumweight fighter in both Burrito Men Showdown games.
+Bill the Burrito Man lives in Burrito Town and stars in many of weisboys' games on scratch. Bill is a mediumweight [fighter](https://github.com/datatags/burrito-men-showdown/wiki/Fighters-(Showdown-2)) in both Burrito Men Showdown games.
 
 # Overview (_Showdown 1_)
 Bill is the first character and acts as the most average fighter in the game. Bill uses his semi-new design in the original _Showdown_, with sloppier arms and feet. Bill's attacks aren't super powerful, but still have decent range. His Melee A is the Burrito Kick, based off of his main attack in [Da Adventures of Bill 2](https://scratch.mit.edu/projects/141279356/). Bill's Projectile Attack is the Taco. 
