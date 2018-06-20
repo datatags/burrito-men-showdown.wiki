@@ -2,9 +2,9 @@ Powerups are collectible items that randomly drop down from the sky for fighters
 
 # Powerups in _Showdown 1_
 
-* Airhorn: When obtained, the opposing fighter get blasted by the horn, losing health.
+* Airhorn: When obtained, the opposing fighter gets blasted by the horn, losing health.
 * Fishie: Glides around the arena, dealing damage to whoever touches it. Goes away after awhile.
-* Darkness: The screen becomes darker, making it harder to see
+* Darkness: The screen becomes darker, making it harder to see.
 * Ghost: When obtained, glides in a circle around the spot it was spawned. Goes away after awhile.
 * Face Freak: Acts similar to the Fishie, but moves in a different pattern. 
 

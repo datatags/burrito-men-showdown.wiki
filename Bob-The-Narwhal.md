@@ -1,4 +1,6 @@
-Bob is a interdimentional narhwal with amazing powers who lives in a land called Aburbalgon. There, he often becomes bored, so he talks with his friend Gregory the Sheep and hangs out with his friends at the Town of Too Much Literalness. Bob was created by ChickenzRKings on scratch. Bob is a mediumweight [fighter](https://github.com/datatags/burrito-men-showdown/wiki/Fighters-(Showdown-2)) in the Burrito Men Showdown series. In both games, Bob proves to be a skilled battler, having some of the most powerful moves in both games. 
+Bob is a interdimensional narwhal with amazing powers who lives in a land called Aburbalgon. There, he often becomes bored, so he talks with his friend Gregory the Sheep and hangs out with his friends at the Town of Too Much Literalness. Bob was created by 
+ChikensRKingz on scratch. Bob is a medium-weight [fighter](https://github.com/datatags/burrito-men-showdown/wiki/Fighters-(Showdown-2)) in the Burrito Men Showdown series. In both games, Bob proves to be a skilled battler, having some of the most powerful moves 
+in both games. 
 
 # Overview (_Showdown 1_)
 Bob is the 6th character in the original _Showdown_ where he is a very reliable fighter. This is the narwhal's first official appearance on scratch, and thus he got his own [sneak peak project](https://scratch.mit.edu/projects/172573967/) before Burrito Men Showdown was released. Bob's Melee attack is the Tail Whap and his Projectile is the Rainbow Burst. 
