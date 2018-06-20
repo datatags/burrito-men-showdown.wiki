@@ -6,4 +6,4 @@ in both games.
 Bob is the 6th character in the original _Showdown_ where he is a very reliable fighter. This is the narwhal's first official appearance on scratch, and thus he got his own [sneak peek project](https://scratch.mit.edu/projects/172573967/) before Burrito Men Showdown was released. Bob's Melee attack is the Tail Whap and his Projectile is the Rainbow Burst. 
 
 # Overview (_Showdown 2_)
-Bob the Narwhal returns as a fighter in Burrito Men Showdown 2. He retains most of his traits as a very skilled fighter. His Melee A attack is the Tail Whap, returning from the original _Showdown_. His Melee B attack is the Narwhal Drill, boosting him forward. His Projectile Attack is now the Magical Narwhal Shot.  
+Bob the Narwhal returns as a fighter in Burrito Men Showdown 2. He retains most of his traits as a very skilled fighter. His Melee A attack is the Tail Whap, returning from the original _Showdown_. His Melee B attack is the Narwhal Drill, a [Drill Attack](https://github.com/datatags/burrito-men-showdown/wiki/Special-Attacks#shock-attack)boosting him forward. His Projectile Attack is now the Magical Narwhal Shot.  
