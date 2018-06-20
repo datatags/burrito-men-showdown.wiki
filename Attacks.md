@@ -1,4 +1,4 @@
-This is a list of Attacks in both Burrito Men Showdown games. For information about Elemental Attacks, see here.
+This is a list of Attacks in both Burrito Men Showdown games. For information about Special Attacks, see [here](https://github.com/datatags/burrito-men-showdown/wiki/Special-Attacks).
 
 # Attacks in _Showdown 1_ 
 
