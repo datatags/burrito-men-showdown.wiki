@@ -16,4 +16,4 @@ These were elements that were changed/removed from the game once the beta projec
 # Unused Elements
 These elements can be seen by clicking "See Inside" when on Scratch and viewing the project:
 * By looking at the "Level Collision" sprite in the costumes section, an unused Aburbalgon Map can be seen. While this stage never made it into the first game, it is present in the sequel. 
-* The game features a Debug Mode, activated by pressing 1 and H. This shows many variables used in the game. By pressing 1 and Q, you will be asked to "Type in a command". By typing A "lvl Boss1", you will start level 6 of Adventure Mode. This was left over content from when, as stated above, Adventure Mode would've had more content.
+* The game features a [Debug Mode](https://github.com/datatags/burrito-men-showdown/wiki/Debug-Mode), activated by pressing 1 and H. This shows many variables used in the game. By pressing 1 and Q, you will be asked to "Type in a command". By typing A "lvl Boss1", you will start level 6 of Adventure Mode. This was left over content from when, as stated above, Adventure Mode would've had more content.
