@@ -8,6 +8,7 @@ Bill is the first character and acts as the most average fighter in the game. Bi
 Bill is one of the only fighters in Burrito Men Showdown not to be featured as an opponent in Adventure Mode. He is also featured on the thumbnail of the project seemingly battling Bob the Narwhal.
 
 Collectible Description:
+
 _Bill The Burrito Man is the most famous burrito man in history and is constantly having  to either save the world or goof around. In Burrito Men Showdown, Bill is a balanced character with awesome abilities like shooting tacos!_
 
 # Overview (_Showdown 2_)
