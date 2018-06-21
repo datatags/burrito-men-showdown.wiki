@@ -10,6 +10,6 @@ Deals the average amount of damage, but with an additional 5 damage points added
 Deals the average amount of damage, but boosts the opponent upwards.
 ## Flame Attack
 Deals the average amount of damage, but has a lasting "poison" effect. This causes the opponent to be dealt the damage three times on succession.
-
+![Flame Attack](https://raw.githubusercontent.com/wiki/datatags/burrito-men-showdown/images/FlameAttack.jpg?sanitize=true)
 ## Drill Attack
 Deals the average amount of damage, boosting the user forward, making for easy targets.  
