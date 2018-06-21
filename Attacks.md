@@ -29,5 +29,18 @@ This is a list of Attacks in both Burrito Men Showdown games. For information ab
 
 # Attacks in _Showdown 2_
 
+## Bill the Burrito Man
+* Burrito Slap **2** _Normal Attack_
+* Lightning Field **3** _Slash Attack_
+* Taco **2** 
+
 ## Bob Da Ball
-* 
+* Cosmic Aura **4** _Shock Attack_
+* Cosmic Fists **2** _Shock Attack_
+* Laser Blast **4**
+
+## Squirt
+*
+*
+*
+
