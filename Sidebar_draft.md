@@ -1,5 +1,5 @@
-<details>
-<summary>Fighters</summary>
+[details]
+[summary]Fighters[/summary]
 [Main Page](https://github.com/datatags/burrito-men-showdown/wiki/Fighters-(Showdown-2))
 [Bill the Burrito Man](https://github.com/datatags/burrito-men-showdown/wiki/Bill-the-Burrito-Man)
 [Bob Da Ball](https://github.com/datatags/burrito-men-showdown/wiki/Bob-Da-Ball)
@@ -12,4 +12,4 @@
 [Quirko](https://github.com/datatags/burrito-men-showdown/wiki/Quirko)
 [Squid Squad](https://github.com/datatags/burrito-men-showdown/wiki/Squid-Squad)
 [Squirt the Annoyer](https://github.com/datatags/burrito-men-showdown/wiki/Squirt-the-Annoyer)
-</details>
+[/details]
