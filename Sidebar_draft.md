@@ -1,6 +1,5 @@
 <details>
 <summary>Fighters</summary>
-<a href="https://github.com/datatags/burrito-men-showdown/wiki/Fighters-(Showdown-2)">Main Page</a>
 [Main Page](https://github.com/datatags/burrito-men-showdown/wiki/Fighters-(Showdown-2))<br>
 [Bill the Burrito Man](https://github.com/datatags/burrito-men-showdown/wiki/Bill-the-Burrito-Man)<br>
 [Bob Da Ball](https://github.com/datatags/burrito-men-showdown/wiki/Bob-Da-Ball)<br>
