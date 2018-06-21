@@ -1,3 +1,6 @@
+![Squid Squad](https://raw.githubusercontent.com/wiki/datatags/burrito-men-showdown/images/SquidSquad.svg?sanitize=true)
+
+
 The Squid Squad consists of George the Squid, George the Sqid, and George the Skwid. They live in Aburbalgon and are lightweight [fighters](https://github.com/datatags/burrito-men-showdown/wiki/Fighters-(Showdown-2)) in Burrito Men Showdown 2. On March 31st, this 
 character was officially announced in a project on Scratch where players could try out Squid Squad.
 
