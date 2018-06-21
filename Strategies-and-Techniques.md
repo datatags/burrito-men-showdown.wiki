@@ -2,7 +2,7 @@ This page lists types on techniques and strategies that players can use to becom
 
 # Strategies 
 * Navigation in Stages
-* Recovering
+* [Recovering](https://github.com/datatags/burrito-men-showdown/wiki/Recovering)
 
 # Techniques 
 * [Special Attacks](https://github.com/datatags/burrito-men-showdown/wiki/Special-Attacks)
