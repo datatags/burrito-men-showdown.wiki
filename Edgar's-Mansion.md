@@ -1,4 +1,4 @@
-_Edgar's Mansion_ is a stage in both Burrito Men Showdown games. It is based off a selection of levels from weisboys' game, [Da Adventures of Bill 2](https://scratch.mit.edu/projects/141279356/) on Scratch, and is 
+_Edgar's Mansion_ is a [stage](https://github.com/datatags/burrito-men-showdown/wiki/Stages) in both Burrito Men Showdown games. It is based off a selection of levels from weisboys' game, [Da Adventures of Bill 2](https://scratch.mit.edu/projects/141279356/) on Scratch, and is 
 [Edgar](https://github.com/datatags/burrito-men-showdown/wiki/Edgar-and-Frod)'s personal mansion. In the original _Showdown_, it is one of the only stages not to be featured in a level in Adventure Mode. 
 
 # Layout
