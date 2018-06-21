@@ -1,0 +1,1 @@
+Crouching (Also called ducking or blocking) is a move where the fighter's hitbox shrinks and the visual character animates (Seemingly taking cover) to avoid attacks. Player 1 presses [Down Arrow] to Crouch and Player 2 presses [S] to Crouch. Crouching can also be used to clip through platforms on the stage.
