@@ -15,16 +15,16 @@ The ghostly duo have 2 Flame Attacks, making them one of the more damaging light
 
 
 ### Mr. Avocado
-Mr. Avocado has relatively basic attacks, but his Shock Attack, the 
+Mr. Avocado has relatively basic attacks, but his Shock Attack, the Fish Slap can deal high amounts of damage if used properly. 
 
 ### Squid Squad
-
+The Squid Squad can recover well, with their Projectiles which fire often, but deal only 1 damage per shot. It's best to go into an open area and use their Triple Shot move, which will deal 3 damage per shot if the opponent is hit directly. In times of danger, Slash Attack the opponent, to get them away long enough to refocus. 
 
 ### Mr. PBJ
-
+Mr. PBJ doesn't have the greatest moves, but he can recover quickly, but may suffer from heavyweights and their high damage.
 
 ### Quirko
-
+Quirko's 
 
 ### Fish Stickman
 
