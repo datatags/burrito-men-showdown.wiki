@@ -22,7 +22,5 @@
 [Quirko](https://github.com/datatags/burrito-men-showdown/wiki/Quirko)
 
 [Squid Squad](https://github.com/datatags/burrito-men-showdown/wiki/Squid-Squad)
-
 [Squirt the Annoyer](https://github.com/datatags/burrito-men-showdown/wiki/Squirt-the-Annoyer)
-
 </details>
