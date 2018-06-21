@@ -64,4 +64,6 @@ This is a list of Attacks in both Burrito Men Showdown games. For information ab
 
 ## Mr. PBJ
 
-
+* Sandwhich Slap **1** _Normal Attack_
+* Peanut Whack **2** _Shock Attack_
+* Peanut Shot **1**
