@@ -1,4 +1,5 @@
-Special Attacks are maneuvers that fighters use to battle. These attacks are not present in the first Burrito Men Showdown, as every attack was a basic type, dealing damage normally. Each Special attack has a different affect on the opponent. There are 5 different types of special attacks so far, with more planning on being added. 
+Special Attacks are manoeuvers that fighters use to deal damage. These attacks are not present in the first Burrito Men Showdown, as every attack was a basic type, dealing damage normally. Each Special attack has a different affect on the opponent. There are 5 
+different types of special attacks so far, with more planning on being added. 
 
 # Types of Special Attacks
 ## Normal Attack
