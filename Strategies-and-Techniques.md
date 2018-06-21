@@ -6,4 +6,4 @@ This page lists types on techniques and strategies that players can use to becom
 
 #Techniques 
 * Special Attacks
-* Camping 
+* [Camping](https://github.com/datatags/burrito-men-showdown/wiki/Camping) 
