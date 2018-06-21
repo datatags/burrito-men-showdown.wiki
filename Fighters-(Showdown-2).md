@@ -32,7 +32,7 @@ The heavyweights consist of:
 
 * Chimi Changa
 * [Da Box](https://github.com/datatags/burrito-men-showdown/wiki/Da-Box)
-* Plaid Skull
+* [Plaid Skull](https://github.com/datatags/burrito-men-showdown/wiki/Plaid-Skull)
 * Dark Quirko
 * Knightly Potato
 * Retro Da Box
