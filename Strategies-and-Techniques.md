@@ -1,1 +1,9 @@
-This page lists types on techniques and strategies that players can use to become better at playing the Burrito Men Showdown games. It should be noted that many of these techniques may or may not be helpful for the original _Showdown_, as _Showdown 2_ features a more complex engine. 
+This page lists types on techniques and strategies that players can use to become better at playing the Burrito Men Showdown games. It should be noted that many of these techniques may or may not be helpful for the original _Showdown_, as _Showdown 2_ features a more complex engine.
+
+# Strategies 
+* Navigation in Stages
+* Recovering
+
+#Techniques 
+* Special Attacks
+* Camping 
