@@ -1,0 +1,1 @@
+Camping is the act of moving to and staying in an isolated, safe place, such as the far corner of a stage, to avoid the opponent. 
