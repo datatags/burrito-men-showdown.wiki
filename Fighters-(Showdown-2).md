@@ -1,3 +1,5 @@
+![Fighters](https://raw.githubusercontent.com/wiki/datatags/burrito-men-showdown/images/BMSTrailerPic.JPG?sanitize=true)
+
 The fighters in Burrito Men Showdown 2 represent the playable heroes and villains. In _Showdown 2_ each character has their own statistics and attacks.
 
 ## _Lightweights_
