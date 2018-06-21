@@ -5,5 +5,5 @@ This page lists types on techniques and strategies that players can use to becom
 * Recovering
 
 #Techniques 
-* Special Attacks
+* [Special Attacks](https://github.com/datatags/burrito-men-showdown/wiki/Special-Attacks)
 * [Camping](https://github.com/datatags/burrito-men-showdown/wiki/Camping) 
