@@ -1,3 +1,5 @@
+![Squirt](https://raw.githubusercontent.com/wiki/datatags/burrito-men-showdown/images/Squirt.svg?sanitize=true)
+
 Squirt the Annoyer is a smallfry Burrito Man and a lightweight [fighter](https://github.com/datatags/burrito-men-showdown/wiki/Fighters-(Showdown-2)) in the Burrito Men Showdown series. 
 
 # Overview
