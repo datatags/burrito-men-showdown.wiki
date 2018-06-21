@@ -10,3 +10,5 @@ sequel was recently shared in beta in June 2018. Both games feature various figh
 
 * Play the original Burrito Men Showdown [here](https://scratch.mit.edu/projects/173648758/#player) 
 * Play the sequel, Burrito Men Showdown 2 - Elemental Strike by downloading from GitHub!
+
+![Battlefront 2 Spoof Poster](https://raw.githubusercontent.com/wiki/datatags/burrito-men-showdown/images/BMS2BattlefrontIISpoof.png?sanitize=true)
