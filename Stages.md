@@ -23,3 +23,6 @@ Stages are the environments that [characters](https://github.com/datatags/burrit
 * Da Box Realm
 * World of Weisboys
 * Bob's Room
+* Kitchen
+* Spudverse
+* Sketchpad
