@@ -40,7 +40,11 @@ This is a list of Attacks in both Burrito Men Showdown games. For information ab
 * Laser Blast **4**
 
 ## Squirt
-*
-*
-*
+* Crazy Cry **2** _Normal Attack_
+* Spazzy Magic **3** _Slash Attack_
+* Pitiful Punch **4**
+
+## Edgar and Frod
+
+
 
