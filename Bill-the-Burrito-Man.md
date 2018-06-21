@@ -1,3 +1,4 @@
+![Bill](https://raw.githubusercontent.com/wiki/datatags/burrito-men-showdown/images/Bill.svg)
 Bill the Burrito Man lives in Burrito Town and stars in many of weisboys' games on scratch. Bill is a medium-weight [fighter](https://github.com/datatags/burrito-men-showdown/wiki/Fighters-(Showdown-2)) in both Burrito Men Showdown games.
 
 # Overview (_Showdown 1_)
