@@ -11,11 +11,11 @@ Bob's strong suit is his Laser Blasts, which fire fairly rapidly. Use these when
 Squirt has the ability to easily run from a fight quickly, due to his superb speed. Squirts attacks may not be that great for countering, but his Projectiles can save his skin in times of danger.
 
 ### Edgar and Frod
-The ghostly duo have 2 Flame Attacks, making them one of the more damaging lightweights. Going head-on with this fighter may be the right choice, until at low heath.
+The ghostly duo have 2 Flame Attacks, making them one of the more damaging lightweights. Going head-on with this fighter may be the right choice, until at low heath. Edgar and Frod have 130 health, which is slightly above average, so make every hit count.
 
 
 ### Mr. Avocado
-
+Mr. Avocado has relatively basic attacks, but his Shock Attack, the 
 
 ### Squid Squad
 
