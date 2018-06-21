@@ -1,4 +1,4 @@
-![Bob The Narwhal](hxxps://raw.githubusercontent.com/wiki/datatags/burrito-men-showdown/images/BobNarwhal.svg?sanitized=true)
+![Bob The Narwhal](https://raw.githubusercontent.com/wiki/datatags/burrito-men-showdown/images/BobNarwhal.svg?sanitized=true)
 
 Bob is a interdimensional narwhal with amazing powers who lives in a land called Aburbalgon. There, he often becomes bored, so he talks with his friend Gregory the Sheep and hangs out with his friends at the Town of Too Much Literalness. Bob was created by 
 ChikensRKingz on scratch. Bob is a medium-weight [fighter](https://github.com/datatags/burrito-men-showdown/wiki/Fighters-(Showdown-2)) in the Burrito Men Showdown series. In both games, Bob proves to be a skilled battler, having some of the most powerful moves 
