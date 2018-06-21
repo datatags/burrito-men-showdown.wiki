@@ -30,3 +30,4 @@ This is a list of Attacks in both Burrito Men Showdown games. For information ab
 # Attacks in _Showdown 2_
 
 ## Bob Da Ball
+* 
