@@ -1,6 +1,6 @@
 <details>
 <summary>Fighters</summary>
-<a href="https://github.com/datatags/burrito-men-showdown/wiki/Fighters-(Showdown-2)">Main Page</a><br>
+<strong><a href="https://github.com/datatags/burrito-men-showdown/wiki/Fighters-(Showdown-2)">Main Page</a></strong><br>
 <a href="https://github.com/datatags/burrito-men-showdown/wiki/Bill-the-Burrito-Man">Bill the Burrito Man</a><br>
 <a href="https://github.com/datatags/burrito-men-showdown/wiki/Bob-Da-Ball">Bob Da Ball</a><br>
 <a href="https://github.com/datatags/burrito-men-showdown/wiki/Bob-The-Narwhal">Bob the Narwhal</a><br>
