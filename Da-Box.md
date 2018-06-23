@@ -5,6 +5,10 @@ Bill](https://scratch.mit.edu/projects/92760892/) where he was the main antagoni
 
 Da Box is one of the stronger fighters in the game, with his attacks having more range, thus dealing more damage. Da Box's Melee attack is the Flame Breath and his projectile is the Evil Energy. Da Box is present on the thumbnail of the project, battling Bob Da Ball.
 
+Collectible Description:
+
+_Once a great leader now evil, Da Box is the arch-enemey of all the Burrito Men. He loves annoying Bill, Quiro, and Bob da Ball. In Burritio men Showdown, he'll do just that, trust me!_
+
 # Overview (_Showdown 2_)
 Da Box makes a return as one of the most powerful fighters. Da Box moves quite slow, but more than makes up for it with his mighty Melee and Projectile attacks. His Melee A attack is the Da Box Shield, dealing high damage. His Projectile is the Purple Fire Flame. 
 His Melee B attack is the Flame Breath, returning from the original game. 
