@@ -1,0 +1,1 @@
+The Ghost is an enemy in Da Adventures for Bill 2 and a powerup in both Burrito Men Showdown games.
