@@ -34,7 +34,7 @@ Quirko's
 
 
 ### Bob the Narhwal
-
+Bob's Drill Attack can be used to both escape danger and navigating the stage. His Triple Shot can easily overwhelm the opponent. 
 
 ### Chimi Changa
 
