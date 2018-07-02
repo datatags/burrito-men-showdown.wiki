@@ -9,3 +9,4 @@ This page lists types on techniques and strategies that players can use to becom
 * [Camping](https://github.com/datatags/burrito-men-showdown/wiki/Camping) 
 * [Crouching](https://github.com/datatags/burrito-men-showdown/wiki/Crouching)
 * [Clipping](https://github.com/datatags/burrito-men-showdown/wiki/Clipping)
+* [Projectiles](https://github.com/datatags/burrito-men-showdown/wiki/Projectile)
