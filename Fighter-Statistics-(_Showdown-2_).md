@@ -1,4 +1,4 @@
-This page lists statistics for each fighter in Burrito Men Showdown 2. Click [here](https://github.com/datatags/burrito-men-showdown/wiki/Attacks) and here for further information on attacks.
+This page lists statistics for each fighter in Burrito Men Showdown 2. Click [here](https://github.com/datatags/burrito-men-showdown/wiki/Attacks) and [here](https://github.com/datatags/burrito-men-showdown/wiki/Special-Attacks) for further information on attacks.
 
 Fighter Name | Jump Boost | Speed | Health | Attack Delay
 -------------|------------|-------|--------|-------------
