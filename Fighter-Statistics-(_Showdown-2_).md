@@ -21,3 +21,4 @@ Dark Quirko | 15 | 2.5  | 200  | 0.5
 Knightly Potato | 15 | 3.5 | 165  | 0.3
 Retro Da Box | 15  | 4  | 185  | 0.6
 Earth Bob Da Ball | 17 | 3.5  | 145  | 0.4
+Flamed Skull | 16 | 3 | 150 | 0.3 |
