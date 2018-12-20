@@ -114,3 +114,7 @@ speed: 3.5
 health: 145 
 fallspeed: 4
 attackdelay: 0.4
+
+Fighter Name | Jump Boost | Speed | Health | Attack Delay
+-------------|------------|-------|--------|-------------
+Bill | 14 | 0.5 | 120 | 0.3
