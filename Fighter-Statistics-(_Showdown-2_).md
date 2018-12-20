@@ -118,3 +118,4 @@ attackdelay: 0.4
 Fighter Name | Jump Boost | Speed | Health | Attack Delay
 -------------|------------|-------|--------|-------------
 Bill | 14 | 0.5 | 120 | 0.3
+Bob Da Ball | 19 | 4.5 | 110 | 0.2
