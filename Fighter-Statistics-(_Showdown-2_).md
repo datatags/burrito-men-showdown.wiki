@@ -1,4 +1,4 @@
-This page lists statistics for each fighter in Burrito Men Showdown 2.
+This page lists statistics for each fighter in Burrito Men Showdown 2. For a list of fighter attack types and damage see 
 
 Fighter Name | Jump Boost | Speed | Health | Attack Delay
 -------------|------------|-------|--------|-------------
