@@ -121,3 +121,5 @@ Bill | 14 | 0.5 | 120 | 0.3
 Bob Da Ball | 19 | 4.5 | 110 | 0.2
 Squirt | 16 | 7 | 75 | 0.3
 Edgar and Frod | 18 | 5.5 | 130 | 0.4
+Mr. Avocado | 14 | 7 | 130 | 0.4 |
+Squid Squad | 20 | 4 | 100 | 0.4 |
