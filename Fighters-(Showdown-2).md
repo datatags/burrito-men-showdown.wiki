@@ -1,6 +1,6 @@
 ![Fighters](https://raw.githubusercontent.com/wiki/datatags/burrito-men-showdown/images/BMSTrailerPic.JPG?sanitize=true)
 
-The fighters in Burrito Men Showdown 2 represent the playable heroes and villains. In _Showdown 2_ each character has their own statistics and attacks. For a list of such statistics, see [here](https://github.com/datatags/burrito-men-showdown/wiki/Fighter-Statistics-(_Showdown-2_)).
+The fighters in Burrito Men Showdown 2 represent the playable heroes and villains. In _Showdown 2_ each character has their own statistics and attacks. For a list of such statistics, see [here](https://github.com/datatags/burrito-men-showdown/wiki/Fighter-Statistics-(Showdown-2)).
 
 ## _Lightweights_
 Lightweights are often more agile then the likes of medium-weights and heavyweights. They can usually jump higher, have greater speed, and can attack quickly. However, they suffer from low health.
