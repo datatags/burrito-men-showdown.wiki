@@ -6,4 +6,4 @@ On the left, there are stone platforms the fighters can navigate on, and on the 
 Squirt the Annoyer can easily dominate the fight in this map, with his unmatched speed and jump ability. He can navigate quickly and retreat to areas more quickly than most other fighters. However, Da Box can prove to be useful as he can trap opponents with his big fireballs. 
 
 ## Changes in _Showdown 2_
-No gameplay features were altered for the sequel, however more visual details are present, such as the grass having leaves, and visible towers in the background.
+No gameplay features were altered for the sequel, however more visual details are present, such as the grass having leaves, and visible towers in the background However, these changed were reverted in the June 22nd release, as Planet Box received a complete redesign to match it's canon appearance. 
