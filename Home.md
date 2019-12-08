@@ -11,7 +11,9 @@ sequel was shared in beta in June 2018. Both games feature various fighters rang
 ![Logo](https://github.com/datatags/burrito-men-showdown/wiki/images/BMSWikiPic.png)
 
 # Burrito Men Showdown News
-* **June 20th, 2018**: A year after 0.24, the game is back in developemnt and version 0.25 will be released on June 22nd!
+**December 8th, 2019**: 0.26 is released and fixes some visual and gameplay glitches.
+* **June 22nd, 2019**: O.25 is released and adds a new fighter and some changes due to Scratch 3.0.
+* **June 20th, 2019**: A year after 0.24, the game is back in developemnt and version 0.25 will be released on June 22nd!
 * **June 20th, 2018**: Burrito Men Showdown 2 BETA v0.24 was released and adds 3 new stages and a new powerup. Project is currently unshared due to technical difficulties.  Please compile from GitHub using provided instructions.
 * **June 9th, 2018**: Burrito Men Showdown 2 BETA was publicly shared on scratch. This was the first ever playable version of the game.
  
